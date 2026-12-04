@@ -2,6 +2,9 @@
 
 Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every rule passes.
 
+## agent-attack-preflight
+- ships a .py file (scripts/ssrf_cases.py)
+
 ## applicant-kit
 - credential from the environment (references/github-mcp.md:19)
 - credential from the environment (references/github-mcp.md:24)
