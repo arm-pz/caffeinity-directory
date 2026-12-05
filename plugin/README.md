@@ -1,6 +1,6 @@
 # Caffeinity skills (directory edition)
 
-35 agent skills for Claude Code by Abdul Rahman P Z: writing and content, search
+37 agent skills for Claude Code by Abdul Rahman P Z: writing and content, search
 visibility, release checks, research and decisions, careers, outbound and learning. Every skill
 is plain Markdown. Nothing in this plugin runs code, installs packages, sends data anywhere or
 reads credentials: each skill is instructions and reference notes that Claude reads when the
@@ -27,12 +27,14 @@ its own page, source repo and trigger tests at [skillsmith.tech](https://skillsm
 - **find-partners**: Finds real, non-competing businesses and publishers that share your audience, such as complementary tools, agencies, newsletters and podcasts, screens out link sellers, picks one collaboration per partner (guest post, expert quote, co-made data, integration listing, podcast) and drafts the ask, written to a partners CSV and one ask file per partner.
 - **findable-polish**: Audit content for discoverability gaps with the Findable skill, then generate improved alternatives with Wordsmith.
 - **fix-skill-visibility**: Apply and verify evidence-backed fixes for individual agent skill pages missing from Google, using a check-skill-visibility report or equivalent URL-level findings.
+- **inbox-sweep**: Takes an overloaded Gmail or Outlook inbox down to zero and keeps it there, in seven passes - triage rules, bulk purge search strings, a reply-today/this-week/never shortlist with drafts, reply templates, refill-stopping filters, long-thread summaries, and a 15-minute Friday reset.
 - **keyword-guard**: Plan SEO topic clusters and eliminate keyword cannibalization so exactly one page wins each query.
 - **keyword-resolver**: Resolve keyword cannibalization with Keyword-Guard, then generate alternative titles/H1/meta descriptions with Wordsmith.
 - **platform-content**: Platform-native content packs: Twitter/X threads, LinkedIn posts, YouTube and TikTok scripts, Instagram captions, newsletter issues, blog articles, podcast outlines, 30-day calendars and repurposing chains, each with hook, body and call to action, built from a brief about your platform, niche, audience and goal.
 - **pre-ship-performance-audit**: Audit and fix real-world web app performance before launch using four independent read-only subagent audits covering images and fonts, frontend bundles and rendering, database queries and APIs, and server, network and user-flow measurement.
 - **production-code**: Production-ready code delivered as a complete artifact: scripts, bug fixes with the root cause, API integrations, SQL of any complexity, automation jobs, scrapers, data analysis in pandas or R, technical documentation and architecture write-ups, each with setup steps, error handling and a plain-English explanation of every section.
 - **recruiter-lens**: Review resumes, CVs, cover letters and LinkedIn profiles the way recruiters commonly screen them, and prepare candidates for interviews.
+- **refine-talking-reels**: Refine an existing talking-head video into a short vertical reel with translated or animated captions, story-led cutaways, and optional reaction inserts.
 - **research-brief**: Decision-grade research: topic overviews, competitor and industry analysis, literature reviews, fact checks with conflicting sources flagged, synthesis of expert positions, trend scans, due diligence on a partner or investment, interpretation of numbers found in public sources and one-page executive briefs, with every claim tied to a dated source read in the session and unknowns named instead of filled in.
 - **sales-copy**: Direct-response conversion assets: long-form sales pages, launch and abandoned-cart email sequences, Facebook, Google and LinkedIn ad variations, landing pages, product descriptions, video sales letter and webinar scripts, upsell flows and testimonial frameworks, each with headline, subheadline, body and call to action, built from the product, the buyer, their awareness level and the conversion goal.
 - **seo-polish**: Audit SEO health with seo-crawl (and seo-audit when installed), then generate optimized alternatives with Wordsmith.

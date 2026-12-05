@@ -2,8 +2,20 @@
 
 Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every rule passes.
 
+## aeo-loss-diagnosis
+- ships a .py file (scripts/loss_ledger.py)
+- ships a .py file (scripts/test_loss_ledger.py)
+
 ## agent-attack-preflight
 - ships a .py file (scripts/ssrf_cases.py)
+
+## ai-starter-course
+- install or launcher command (RELEASE-NOTES.md:8)
+- install or launcher command (site/ai-starter-course.md:31)
+- install or launcher command (site/ai-starter-course.md:6)
+
+## anthropic-claude-code-playbook
+- ships a .js file (scripts/update-claude-md.js)
 
 ## applicant-kit
 - credential from the environment (references/github-mcp.md:19)
@@ -28,6 +40,9 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 
 ## draft-skill
 - install or launcher command (references/trigger-cases.md:46)
+
+## email-preflight
+- ships a .py file (scripts/lint_email.py)
 
 ## findable
 - install or launcher command (SKILL.md:69)
@@ -100,6 +115,14 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - install or launcher command (references/workflow-map.md:53)
 - ships a .py file (scripts/catalog.py)
 
+## public-domain-match-cut
+- install or launcher command (SKILL.md:36)
+- install or launcher command (site-page.md:25)
+- install or launcher command (site-page.md:6)
+- ships a .py file (scripts/build_match_cut.py)
+- ships a .py file (scripts/preview_anchor.py)
+- ships a .py file (scripts/test_build_match_cut.py)
+
 ## publish-pipeline
 - credential from the environment (SKILL.md:133)
 - credential from the environment (SKILL.md:180)
@@ -114,6 +137,9 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - credential from the environment (references/workflow.md:72)
 - install or launcher command (SKILL.md:183)
 - …and 12 more
+
+## reel-cutaway-storyboard
+- ships a .py file (scripts/render_board.py)
 
 ## release-gate-chair
 - ships a .mjs file (scripts/check_gate.mjs)
@@ -172,9 +198,17 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - ships a .py file (scripts/test_check_skill.py)
 - ships a .py file (scripts/verify_mod.py)
 
+## skills-to-dynamic-workflow
+- ships a .js file (assets/workflow-template.js)
+- ships a .js file (references/examples/review-a-pull-request.js)
+- ships a .mjs file (scripts/check_workflow.mjs)
+
 ## straight-prose
 - ships a .py file (scripts/slop_scan.py)
 - ships a .py file (scripts/test_slop_scan.py)
+
+## travel-poster-storyboard
+- file over 256 KiB (examples/amsterdam-lock.png)
 
 ## tune-and-ship
 - ships a .py file (scripts/queue.py)
@@ -193,3 +227,13 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - install or launcher command (references/workflows.md:12)
 - install or launcher command (references/workflows.md:14)
 - ships a .py file (scripts/route_check.py)
+
+## x-growth-post
+- install or launcher command (SKILL.md:38)
+- install or launcher command (SKILL.md:66)
+- install or launcher command (evals/evals.json:6)
+- install or launcher command (evals/trigger-cases.md:16)
+- install or launcher command (references/examples.md:104)
+- install or launcher command (references/trigger-cases.md:16)
+- ships a .py file (scripts/check_package.py)
+- ships a .py file (scripts/test_check_package.py)
