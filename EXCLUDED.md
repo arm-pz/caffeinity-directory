@@ -9,6 +9,10 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 ## agent-attack-preflight
 - ships a .py file (scripts/ssrf_cases.py)
 
+## ai-consulting-proposal
+- ships a .py file (scripts/roi_pack.py)
+- ships a .py file (scripts/test_roi_pack.py)
+
 ## ai-starter-course
 - install or launcher command (RELEASE-NOTES.md:8)
 - install or launcher command (site/ai-starter-course.md:31)
@@ -155,6 +159,11 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - ships a .mjs file (scripts/check_gate.mjs)
 - ships a .mjs file (scripts/gate_ingest.mjs)
 - ships a .mjs file (scripts/gate_record.mjs)
+
+## remote-job-boards
+- ships a .py file (scripts/listing_check.py)
+- ships a .py file (scripts/pick_boards.py)
+- ships a .py file (scripts/test_remote_job_boards.py)
 
 ## replace-dead-tools
 - install or launcher command (SKILL.md:92)
