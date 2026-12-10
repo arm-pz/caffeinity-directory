@@ -45,6 +45,10 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 ## draft-skill
 - install or launcher command (references/trigger-cases.md:46)
 
+## economize-swarm
+- install or launcher command (site-page.md:26)
+- install or launcher command (site-page.md:6)
+
 ## email-preflight
 - ships a .py file (scripts/lint_email.py)
 
