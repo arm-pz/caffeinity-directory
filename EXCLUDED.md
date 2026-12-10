@@ -46,7 +46,7 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - install or launcher command (references/trigger-cases.md:46)
 
 ## economize-swarm
-- install or launcher command (site-page.md:26)
+- install or launcher command (site-page.md:33)
 - install or launcher command (site-page.md:6)
 
 ## email-preflight
