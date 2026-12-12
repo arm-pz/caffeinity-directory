@@ -9,6 +9,20 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 ## agent-attack-preflight
 - ships a .py file (scripts/ssrf_cases.py)
 
+## agent-rule-eval
+- ships a .py file (examples/tdd-bug-fix/checks/outcome.py)
+- ships a .py file (examples/tdd-bug-fix/fake_agent.py)
+- ships a .py file (examples/tdd-bug-fix/fixture/repo/shop/__init__.py)
+- ships a .py file (examples/tdd-bug-fix/fixture/repo/shop/cart.py)
+- ships a .py file (examples/tdd-bug-fix/fixture/repo/tests/__init__.py)
+- ships a .py file (examples/tdd-bug-fix/fixture/repo/tests/test_cart.py)
+- ships a .py file (scripts/rule_eval.py)
+- ships a .py file (scripts/test_rule_eval.py)
+
+## agent-use-case-triage
+- ships a .py file (scripts/test_triage.py)
+- ships a .py file (scripts/triage.py)
+
 ## ai-consulting-proposal
 - ships a .py file (scripts/roi_pack.py)
 - ships a .py file (scripts/test_roi_pack.py)
