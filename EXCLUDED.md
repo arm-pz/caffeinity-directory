@@ -19,6 +19,12 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - ships a .py file (scripts/rule_eval.py)
 - ships a .py file (scripts/test_rule_eval.py)
 
+## agent-step-graph
+- ships a .py file (examples/python-fix/project/calc.py)
+- ships a .py file (examples/python-fix/project/test_calc.py)
+- ships a .py file (scripts/stepgraph.py)
+- ships a .py file (scripts/test_stepgraph.py)
+
 ## agent-use-case-triage
 - ships a .py file (scripts/test_triage.py)
 - ships a .py file (scripts/triage.py)
