@@ -243,6 +243,9 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 ## travel-poster-storyboard
 - file over 256 KiB (examples/amsterdam-lock.png)
 
+## trim-agent-harness
+- ships a .py file (scripts/harness_inventory.py)
+
 ## tune-and-ship
 - ships a .py file (scripts/queue.py)
 
