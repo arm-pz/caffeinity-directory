@@ -122,6 +122,10 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - ships a .py file (scripts/test_typecheck_gate.py)
 - ships a .py file (scripts/typecheck_gate.py)
 
+## post-hooks
+- ships a .py file (scripts/hook_check.py)
+- ships a .py file (scripts/test_hook_check.py)
+
 ## pre-ship-security-red-team
 - ships a .mjs file (assets/negative-control.mjs)
 - ships a .mjs file (scripts/check_results.mjs)
