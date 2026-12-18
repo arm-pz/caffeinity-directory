@@ -96,6 +96,7 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 
 ## harness-audit
 - install or launcher command (SKILL.md:32)
+- ships a .py file (scripts/common.py)
 - ships a .py file (scripts/inventory.py)
 - ships a .py file (scripts/mine_sessions.py)
 - ships a .py file (scripts/score.py)
