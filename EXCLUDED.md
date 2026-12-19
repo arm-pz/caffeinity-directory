@@ -59,6 +59,10 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 ## course-builder
 - ships a .py file (scripts/check_course.py)
 
+## cut-trial-variants
+- install or launcher command (publish-commands.txt:39)
+- ships a .py file (scripts/overlap_check.py)
+
 ## do-better
 - ships a .py file (bracket.py)
 
