@@ -76,6 +76,13 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 ## email-preflight
 - ships a .py file (scripts/lint_email.py)
 
+## exercise-to-animation
+- file over 256 KiB (assets/0405.png)
+- file over 256 KiB (assets/2137.png)
+- file over 256 KiB (references/02-motion.png)
+- file over 256 KiB (references/03-endpoints.png)
+- ships a .py file (scripts/render.py)
+
 ## findable
 - install or launcher command (SKILL.md:69)
 - install or launcher command (references/distribution.md:11)
