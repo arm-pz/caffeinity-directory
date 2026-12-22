@@ -63,6 +63,10 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - install or launcher command (publish-commands.txt:39)
 - ships a .py file (scripts/overlap_check.py)
 
+## deeper-not-bigger
+- ships a .py file (scripts/brief.py)
+- ships a .py file (scripts/test_brief.py)
+
 ## do-better
 - ships a .py file (bracket.py)
 
