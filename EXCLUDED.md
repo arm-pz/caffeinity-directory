@@ -53,6 +53,10 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - install or launcher command (references/siblings.md:38)
 - install or launcher command (references/siblings.md:39)
 
+## build-scroll-page
+- install or launcher command (references/checks.md:8)
+- ships a .mjs file (scripts/scrollshot.mjs)
+
 ## cold-email-ops
 - ships a .py file (scripts/cold_email_math.py)
 
