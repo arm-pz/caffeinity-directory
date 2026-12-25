@@ -99,6 +99,25 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - install or launcher command (references/listing.md:83)
 - ships a .py file (scripts/check_listing.py)
 
+## gemini-docs-mcp-setup
+- credential from the environment (SKILL.md:55)
+- credential from the environment (SKILL.md:77)
+- credential from the environment (SKILL.md:91)
+- credential from the environment (evals/evals.json:41)
+- credential from the environment (references/setup-by-agent.md:151)
+- credential from the environment (references/trigger-cases.md:25)
+- credential from the environment (references/verify-and-troubleshoot.md:18)
+- install or launcher command (SKILL.md:70)
+- install or launcher command (SKILL.md:71)
+- install or launcher command (references/setup-by-agent.md:102)
+- install or launcher command (references/setup-by-agent.md:105)
+- install or launcher command (references/setup-by-agent.md:111)
+- …and 9 more
+
+## gemini-file-slicing
+- ships a .py file (scripts/slice_check.py)
+- ships a .py file (scripts/test_slice_check.py)
+
 ## get-indexed
 - credential from the environment (SKILL.md:46)
 - credential from the environment (references/setup.md:20)
@@ -112,6 +131,10 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - install or launcher command (SKILL.md:120)
 - ships a .py file (scripts/scan_mentions.py)
 - ships a .py file (scripts/test_scan_mentions.py)
+
+## google-security-checkup
+- ships a .py file (scripts/audit_report_check.py)
+- ships a .py file (scripts/test_audit_report_check.py)
 
 ## harness-audit
 - install or launcher command (SKILL.md:32)
@@ -256,6 +279,10 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - ships a .py file (scripts/scaffold_mod.py)
 - ships a .py file (scripts/test_check_skill.py)
 - ships a .py file (scripts/verify_mod.py)
+
+## skills-in-chrome
+- ships a .py file (scripts/check_chrome_skill.py)
+- ships a .py file (scripts/test_check_chrome_skill.py)
 
 ## skills-to-dynamic-workflow
 - ships a .js file (assets/workflow-template.js)
