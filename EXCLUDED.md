@@ -269,6 +269,7 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 
 ## skill-eval-suite
 - ships a .py file (scripts/ablation.py)
+- ships a .py file (scripts/grade.py)
 - ships a .py file (scripts/intake.py)
 - ships a .py file (scripts/score.py)
 - ships a .py file (scripts/traces.py)
