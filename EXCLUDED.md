@@ -67,6 +67,10 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 ## course-builder
 - ships a .py file (scripts/check_course.py)
 
+## customer-sentence-miner
+- ships a .py file (scripts/quote_miner.py)
+- ships a .py file (scripts/test_quote_miner.py)
+
 ## cut-trial-variants
 - install or launcher command (publish-commands.txt:39)
 - ships a .py file (scripts/overlap_check.py)
