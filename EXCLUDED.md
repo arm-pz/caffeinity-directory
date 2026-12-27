@@ -29,6 +29,10 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - ships a .py file (scripts/test_triage.py)
 - ships a .py file (scripts/triage.py)
 
+## ai-board-of-directors
+- ships a .py file (scripts/board_check.py)
+- ships a .py file (scripts/test_board_check.py)
+
 ## ai-consulting-proposal
 - ships a .py file (scripts/roi_pack.py)
 - ships a .py file (scripts/test_roi_pack.py)
