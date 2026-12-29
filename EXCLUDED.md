@@ -3,7 +3,9 @@
 Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every rule passes.
 
 ## aeo-loss-diagnosis
+- ships a .py file (scripts/citations.py)
 - ships a .py file (scripts/loss_ledger.py)
+- ships a .py file (scripts/test_citations.py)
 - ships a .py file (scripts/test_loss_ledger.py)
 
 ## agent-attack-preflight
@@ -41,6 +43,10 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - install or launcher command (RELEASE-NOTES.md:8)
 - install or launcher command (site/ai-starter-course.md:31)
 - install or launcher command (site/ai-starter-course.md:6)
+
+## ai-visibility-tracker
+- ships a .py file (scripts/test_visibility_tracker.py)
+- ships a .py file (scripts/visibility_tracker.py)
 
 ## anthropic-claude-code-playbook
 - ships a .js file (scripts/update-claude-md.js)
@@ -187,7 +193,7 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 
 ## prompts-to-skill
 - install or launcher command (SKILL.md:13)
-- install or launcher command (SKILL.md:30)
+- install or launcher command (SKILL.md:31)
 - install or launcher command (references/trigger-cases.md:56)
 
 ## prompts-to-skill-release
@@ -231,6 +237,7 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 
 ## release-gate-ledger
 - ships a .mjs file (scripts/check_gate.mjs)
+- ships a .mjs file (scripts/gate_memory.mjs)
 - ships a .mjs file (scripts/gate_record.mjs)
 - ships a .patch file (patches/pre-ship-performance-audit-ledger-handoff.patch)
 - ships a .patch file (patches/pre-ship-security-red-team-ledger-handoff.patch)
@@ -253,6 +260,7 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 
 ## seo-crawl
 - package-manager file (package.json)
+- ships a .clawhubignore file (.clawhubignore)
 - ships a .mjs file (scripts/lib/checks.mjs)
 - ships a .mjs file (scripts/lib/crawl.mjs)
 - ships a .mjs file (scripts/lib/fetch.mjs)
