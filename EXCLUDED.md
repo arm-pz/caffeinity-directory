@@ -113,6 +113,9 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - install or launcher command (references/listing.md:83)
 - ships a .py file (scripts/check_listing.py)
 
+## fix-skill-checks
+- ships a .py file (scripts/triage.py)
+
 ## gemini-docs-mcp-setup
 - credential from the environment (SKILL.md:55)
 - credential from the environment (SKILL.md:77)
