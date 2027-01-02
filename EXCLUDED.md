@@ -67,6 +67,13 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - install or launcher command (references/checks.md:8)
 - ships a .mjs file (scripts/scrollshot.mjs)
 
+## capture-taste
+- ships a .py file (evals/test_taste_check.py)
+- ships a .py file (scripts/taste_check.py)
+
+## character-locomotion-setup
+- ships a .py file (scripts/check_locomotion.py)
+
 ## cold-email-ops
 - ships a .py file (scripts/cold_email_math.py)
 
@@ -112,6 +119,9 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - install or launcher command (references/listing.md:34)
 - install or launcher command (references/listing.md:83)
 - ships a .py file (scripts/check_listing.py)
+
+## five-line-prompt
+- ships a .py file (scripts/check_five_lines.py)
 
 ## fix-skill-checks
 - ships a .py file (scripts/triage.py)
@@ -163,11 +173,20 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 ## insights-to-prompts
 - ships a .py file (scripts/extract_insights.py)
 
+## invariant-graph
+- ships a .py file (scripts/audit.py)
+
+## made-up-line-spotter
+- ships a .py file (scripts/spot_lines.py)
+
 ## opus-playbook
 - ships a .py file (scripts/worker_diff.py)
 
 ## paper-trail
 - ships a .py file (scripts/check_pages.py)
+
+## paste-safety-check
+- ships a .py file (scripts/scan_paste.py)
 
 ## plugin-directory-gate
 - credential from the environment (references/rules.md:71)
@@ -193,6 +212,9 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - ships a .mjs file (scripts/check_results.mjs)
 - ships a .mjs file (scripts/scaffold_run.mjs)
 - ships a .mjs file (scripts/shared.mjs)
+
+## project-memory
+- ships a .py file (scripts/resume.py)
 
 ## prompts-to-skill
 - install or launcher command (SKILL.md:13)
@@ -261,6 +283,11 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - ships a .py file (scripts/check_tools.py)
 - ships a .py file (scripts/test_check_tools.py)
 
+## safe-retry
+- ships a .py file (examples/weekly-update/job_after.py)
+- ships a .py file (examples/weekly-update/job_before.py)
+- ships a .py file (scripts/retry_check.py)
+
 ## seo-crawl
 - package-manager file (package.json)
 - ships a .clawhubignore file (.clawhubignore)
@@ -309,6 +336,14 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - ships a .js file (references/examples/review-a-pull-request.js)
 - ships a .mjs file (scripts/check_workflow.mjs)
 
+## stop-repeat-feedback
+- ships a .jsonl file (examples/first-try/lessons.jsonl)
+- ships a .py file (evals/test_feedback_gate.py)
+- ships a .py file (examples/first-try/check_first_try.py)
+- ships a .py file (examples/first-try/quiz_v1.py)
+- ships a .py file (examples/first-try/quiz_v2.py)
+- ships a .py file (scripts/feedback_gate.py)
+
 ## straight-prose
 - ships a .py file (scripts/slop_scan.py)
 - ships a .py file (scripts/test_slop_scan.py)
@@ -331,6 +366,16 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 ## upstream-check
 - ships a .mjs file (scripts/drift_check.mjs)
 - ships a .mjs file (scripts/upstream_check.mjs)
+
+## voice-to-brief
+- ships a .jsonl file (evals/cases.jsonl)
+- ships a .jsonl file (evals/known-bad/known-bad.jsonl)
+- ships a .jsonl file (evals/suite.jsonl)
+- ships a .py file (evals/test_brief_check.py)
+- ships a .py file (scripts/brief_check.py)
+
+## weekly-update-coach
+- ships a .py file (scripts/check_update.py)
 
 ## workflow-router
 - install or launcher command (references/workflows.md:12)

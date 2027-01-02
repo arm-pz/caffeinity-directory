@@ -1,6 +1,6 @@
 # Caffeinity skills (directory edition)
 
-44 agent skills for Claude Code by Abdul Rahman P Z: writing and content, search
+46 agent skills for Claude Code by Abdul Rahman P Z: writing and content, search
 visibility, release checks, research and decisions, careers, outbound and learning. Every skill
 is plain Markdown. Nothing in this plugin runs code, installs packages, sends data anywhere or
 reads credentials: each skill is instructions and reference notes that Claude reads when the
@@ -30,6 +30,7 @@ its own page, source repo and trigger tests at [skillsmith.tech](https://skillsm
 - **findable-polish**: Audit content for discoverability gaps with the Findable skill, then generate improved alternatives with Wordsmith.
 - **fix-skill-visibility**: Apply and verify evidence-backed fixes for individual agent skill pages missing from Google, using a check-skill-visibility report or equivalent URL-level findings.
 - **inbox-sweep**: Takes an overloaded Gmail or Outlook inbox down to zero and keeps it there, in seven passes - triage rules, bulk purge search strings, a reply-today/this-week/never shortlist with drafts, reply templates, refill-stopping filters, long-thread summaries, and a 15-minute Friday reset.
+- **job-feed**: Pulls live job postings from the Firecrawl job feed, keeps the ones that fit the user's lanes and location rules and that an agent can actually read, and hands the shortlist to the land-a-job workflow (recruiter-lens, then applicant-kit).
 - **keyword-guard**: Plan SEO topic clusters and eliminate keyword cannibalization so exactly one page wins each query.
 - **keyword-resolver**: Resolve keyword cannibalization with Keyword-Guard, then generate alternative titles/H1/meta descriptions with Wordsmith.
 - **local-business-site**: Builds a finished one-page website for a small local business (shop, salon, trade, clinic, cafe) from the owner's own details: services, prices, hours and contact info, as one HTML file that works on phones.
@@ -38,6 +39,7 @@ its own page, source repo and trigger tests at [skillsmith.tech](https://skillsm
 - **platform-content**: Platform-native content packs: Twitter/X threads, LinkedIn posts, YouTube and TikTok scripts, Instagram captions, newsletter issues, blog articles, podcast outlines, 30-day calendars and repurposing chains, each with hook, body and call to action, built from a brief about your platform, niche, audience and goal.
 - **pre-ship-performance-audit**: Audit and fix real-world web app performance before launch using four independent read-only subagent audits covering images and fonts, frontend bundles and rendering, database queries and APIs, and server, network and user-flow measurement.
 - **production-code**: Production-ready code delivered as a complete artifact: scripts, bug fixes with the root cause, API integrations, SQL of any complexity, automation jobs, scrapers, data analysis in pandas or R, technical documentation and architecture write-ups, each with setup steps, error handling and a plain-English explanation of every section.
+- **rag-plain-english**: Teaches retrieval [RAG] to non-engineers, one question at a time, with the closed-book quiz (the chat app answers from memory) vs the open-book binder (it looks up your pages first, then answers and points to the page).
 - **recruiter-lens**: Review resumes, CVs, cover letters and LinkedIn profiles the way recruiters commonly screen them, and prepare candidates for interviews.
 - **refine-talking-reels**: Refine an existing talking-head video into a short vertical reel with translated or animated captions, story-led cutaways, and optional reaction inserts.
 - **research-brief**: Decision-grade research: topic overviews, competitor and industry analysis, literature reviews, fact checks with conflicting sources flagged, synthesis of expert positions, trend scans, due diligence on a partner or investment, interpretation of numbers found in public sources and one-page executive briefs, with every claim tied to a dated source read in the session and unknowns named instead of filled in.
