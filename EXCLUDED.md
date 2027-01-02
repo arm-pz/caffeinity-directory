@@ -48,9 +48,6 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 - ships a .py file (scripts/test_visibility_tracker.py)
 - ships a .py file (scripts/visibility_tracker.py)
 
-## anthropic-claude-code-playbook
-- ships a .js file (scripts/update-claude-md.js)
-
 ## applicant-kit
 - credential from the environment (references/github-mcp.md:19)
 - credential from the environment (references/github-mcp.md:24)
@@ -347,6 +344,9 @@ Fix each at its source repo (arm-pz/<skill>); the hourly sync adds it once every
 ## straight-prose
 - ships a .py file (scripts/slop_scan.py)
 - ships a .py file (scripts/test_slop_scan.py)
+
+## team-coding-playbook
+- ships a .js file (scripts/update-claude-md.js)
 
 ## travel-poster-storyboard
 - file over 256 KiB (examples/amsterdam-lock.png)

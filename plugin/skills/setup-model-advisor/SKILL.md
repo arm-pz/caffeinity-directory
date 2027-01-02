@@ -1,5 +1,5 @@
 ---
-name: setup-claude-advisor
+name: setup-model-advisor
 description: "Configure persistent advisor and subagent model tiers in Claude Code or local Codex. Use when the user wants an Opus advisor, a Codex equivalent for second opinions, or different models for review, reading, and editing across sessions, even if the user never says advisor or tiering. Audits existing configuration and previews a diff before writing with explicit approval. Not for diagnosing past usage (use diagnose-usage), choosing effort or orchestration for one task (use choose-effort), plan limits or prices, or upgrading a client."
 ---
 # Setup Claude Advisor
